@@ -6430,6 +6430,615 @@
         }
       ],
       "languageNote": "Cours, consignes, réponses et corrigés exclusivement en français."
+    },
+    {
+      "id": "physik",
+      "name": "Physik",
+      "icon": "🌡️",
+      "lang": "de",
+      "languageNote": "LEK Wärmelehre: 16.12.2026. Temperatur/Teilchenmodell, Wasseranomalie und Masse/Volumen/Dichte sind ausdrücklich auf dem sichtbaren Vorbereitungsblatt genannt. Weitere Themen ergänzen den Unterrichtsstoff; das vierte Präsentationsthema ist nicht vollständig belegt. Offene Aufgaben werden per Selbstvergleich bewertet.",
+      "topics": [
+        "Temperatur und Teilchenmodell",
+        "Temperaturskalen",
+        "Anomalie des Wassers",
+        "Masse, Volumen und Dichte",
+        "Experimente und Diagramme",
+        "Diffusion und Brownsche Bewegung",
+        "Wärmeausdehnung",
+        "Wärmeenergie",
+        "Wärmetransport",
+        "Prüfungstraining"
+      ],
+      "questions": [
+        {
+          "topic": "Temperatur und Teilchenmodell",
+          "type": "open",
+          "q": "Vergleiche einen Festkörper, eine Flüssigkeit und ein Gas auf Teilchenebene.",
+          "modelAnswer": "Fest: Teilchen dicht beieinander, schwingen um feste Plätze. Flüssig: dicht beieinander, bewegen sich aneinander vorbei. Gas: große Abstände, freie Bewegung.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperatur und Teilchenmodell",
+          "type": "open",
+          "q": "Warum nimmt ein Gas den gesamten verfügbaren Raum ein?",
+          "modelAnswer": "Seine Teilchen bewegen sich frei in alle Richtungen und verteilen sich im verfügbaren Raum.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperatur und Teilchenmodell",
+          "type": "open",
+          "q": "Erkläre, was sich beim Erwärmen eines Festkörpers auf Teilchenebene ändert.",
+          "modelAnswer": "Die Teilchen schwingen stärker; ihre mittleren Abstände nehmen bei gewöhnlicher Wärmeausdehnung zu. Die Teilchen selbst werden nicht größer.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperatur und Teilchenmodell",
+          "type": "open",
+          "q": "Warum lässt sich Luft leichter zusammendrücken als Wasser?",
+          "modelAnswer": "Zwischen Gasteilchen liegen große Abstände, die beim Zusammendrücken kleiner werden. Flüssigkeitsteilchen liegen bereits dicht beieinander.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperatur und Teilchenmodell",
+          "type": "open",
+          "q": "Erkläre Schmelzen und Erstarren im Teilchenmodell.",
+          "modelAnswer": "Beim Schmelzen verlassen Teilchen ihre festen Plätze und bewegen sich aneinander vorbei. Beim Erstarren bilden sie wieder eine feste Anordnung.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Vergleiche die Fixpunkte der Celsius- und Fahrenheit-Skala bei normalem Luftdruck.",
+          "modelAnswer": "Wasser gefriert bei 0 °C bzw. 32 °F und siedet bei 100 °C bzw. 212 °F.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Was bedeutet der absolute Nullpunkt?",
+          "modelAnswer": "0 K = −273,15 °C. Er ist die tiefstmögliche thermodynamische Temperatur; im vereinfachten Schulmodell ist die thermische Teilchenbewegung minimal.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Ein Körper erwärmt sich von 18 °C auf 43 °C. Gib die Temperaturänderung in Kelvin an.",
+          "modelAnswer": "ΔT = 43 − 18 = 25 K. Temperaturdifferenzen haben in Kelvin und Grad Celsius denselben Zahlenwert.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Anomalie des Wassers",
+          "type": "open",
+          "q": "Beschreibe die Dichteanomalie des Wassers zwischen 0 und 10 °C.",
+          "modelAnswer": "Wasser hat bei 4 °C seine größte Dichte. Beim Abkühlen von 10 auf 4 °C steigt die Dichte, von 4 auf 0 °C sinkt sie wieder.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Anomalie des Wassers",
+          "type": "open",
+          "q": "Warum schwimmt Eis auf Wasser?",
+          "modelAnswer": "Eis besitzt eine geringere Dichte als flüssiges Wasser, weil seine Teilchen eine offenere Struktur bilden.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Anomalie des Wassers",
+          "type": "open",
+          "q": "Zeichne einen tiefen zugefrorenen See im Winter und beschrifte die Wasserschichten.",
+          "modelAnswer": "Oben Eis, unmittelbar darunter Wasser nahe 0 °C, weiter unten zunehmend wärmeres Wasser, am Grund ungefähr 4 °C mit der größten Dichte.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Anomalie des Wassers",
+          "type": "open",
+          "q": "Warum können Fische in einem ausreichend tiefen zugefrorenen See überleben?",
+          "modelAnswer": "Wasser bei etwa 4 °C sinkt nach unten. Die Eisdecke schwimmt und hemmt die Wärmeabgabe. Unter ihr bleibt flüssiges Wasser.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Anomalie des Wassers",
+          "type": "open",
+          "q": "Im Eiswürfelversuch misst das obere Thermometer 2 °C, das untere 4 °C. Trenne Beobachtung und Erklärung.",
+          "modelAnswer": "Beobachtung: oben 2 °C, unten 4 °C. Erklärung: Wasser bei 4 °C hat eine höhere Dichte als Wasser bei 2 °C und sinkt nach unten.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Anomalie des Wassers",
+          "type": "open",
+          "q": "Was passiert mit dem Volumen einer festen Wassermasse beim Gefrieren?",
+          "modelAnswer": "Es nimmt zu. Die Masse bleibt gleich, daher sinkt die Dichte.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Erkläre Masse, Volumen und Dichte mit Formelzeichen und Einheiten.",
+          "modelAnswer": "Masse m: z. B. g; Volumen V: z. B. cm³; Dichte ρ: Masse pro Volumen, z. B. g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Zwei gleich große Metallstücke haben unterschiedliche Massen. Erkläre.",
+          "modelAnswer": "Bei gleichem Volumen besitzt das schwerere Stück die höhere Dichte, denn ρ = m/V.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein homogener Metallblock wird halbiert. Was passiert mit Masse, Volumen und Dichte?",
+          "modelAnswer": "Masse und Volumen halbieren sich. Die Dichte bleibt gleich, da ihr Verhältnis unverändert ist.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat 2,7 g/cm³ Dichte. Was bedeutet diese Angabe?",
+          "modelAnswer": "Ein Kubikzentimeter des Materials hat eine Masse von 2,7 g.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Experimente und Diagramme",
+          "type": "open",
+          "q": "Beschreibe die experimentelle Bestimmung der Masse und des Volumens eines unregelmäßigen Festkörpers.",
+          "modelAnswer": "Masse mit einer Waage messen. Wasserstand V₁ im Messzylinder ablesen, Körper vollständig eintauchen, V₂ ablesen. Körpervolumen V = V₂ − V₁.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Experimente und Diagramme",
+          "type": "open",
+          "q": "Warum muss der Körper bei der Wasserverdrängung vollständig eingetaucht sein?",
+          "modelAnswer": "Nur dann verdrängt er Wasser entsprechend seinem gesamten Volumen. Bei teilweisem Eintauchen misst man nur das eingetauchte Volumen.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Experimente und Diagramme",
+          "type": "open",
+          "q": "Zeichne eine beschriftete Versuchsskizze zur Wasserverdrängung.",
+          "modelAnswer": "Zwei Messzylinder mit Skala: vorher Wasserstand V₁, nachher vollständig eingetauchter Körper und Wasserstand V₂. Beschrifte Wasser, Körper und Volumenänderung V₂ − V₁.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Experimente und Diagramme",
+          "type": "open",
+          "q": "Beim Eintauchen haften Luftblasen am Körper. Wie beeinflusst das die Dichteberechnung?",
+          "modelAnswer": "Die Blasen verdrängen zusätzlich Wasser. Das gemessene Volumen ist zu groß und die berechnete Dichte zu klein.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Experimente und Diagramme",
+          "type": "open",
+          "q": "Beim Erwärmen wurden nach 0, 1, 2, 3 und 4 min die Temperaturen 21, 22, 26, 30 und 36 °C gemessen. Zeichne ein Diagramm.",
+          "modelAnswer": "x-Achse: Zeit in min; y-Achse: Temperatur in °C. Gleichmäßige Skalen, Punkte (0|21), (1|22), (2|26), (3|30), (4|36) eintragen und sinnvoll verbinden.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Diffusion und Brownsche Bewegung",
+          "type": "open",
+          "q": "Tinte verteilt sich in warmem Wasser schneller als in kaltem. Erkläre.",
+          "modelAnswer": "Bei höherer Temperatur bewegen sich Teilchen im Mittel schneller. Dadurch läuft die Diffusion schneller ab.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Diffusion und Brownsche Bewegung",
+          "type": "open",
+          "q": "Warum riecht man Parfüm auch in einiger Entfernung?",
+          "modelAnswer": "Duftstoffteilchen bewegen sich und verteilen sich durch Diffusion in der Luft; Luftströmungen können den Transport zusätzlich beschleunigen.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Diffusion und Brownsche Bewegung",
+          "type": "open",
+          "q": "Unterscheide Brownsche Bewegung und Diffusion.",
+          "modelAnswer": "Brownsche Bewegung: unregelmäßige Bewegung kleiner Schwebeteilchen durch Stöße von Molekülen. Diffusion: selbstständige Durchmischung aufgrund der Teilchenbewegung.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Diffusion und Brownsche Bewegung",
+          "type": "open",
+          "q": "Ein Schüler schreibt: Die Tinte verschwindet im Wasser. Korrigiere.",
+          "modelAnswer": "Die Tinte verschwindet nicht. Ihre Teilchen verteilen sich im Wasser, sodass die Färbung gleichmäßiger wird.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeausdehnung",
+          "type": "open",
+          "q": "Eine Metallkugel passt bei Raumtemperatur knapp durch einen Ring. Was passiert beim Erwärmen nur der Kugel?",
+          "modelAnswer": "Die Kugel dehnt sich aus. Ihr Durchmesser wächst und sie passt möglicherweise nicht mehr durch den Ring.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeausdehnung",
+          "type": "open",
+          "q": "Eine Kugel passt knapp nicht durch einen Metallring. Nenne zwei Möglichkeiten ohne Gewalt.",
+          "modelAnswer": "Kugel abkühlen oder Ring erwärmen. Beim Erwärmen des Rings vergrößert sich auch seine Öffnung.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeausdehnung",
+          "type": "open",
+          "q": "Warum sind Dehnungsfugen an Brücken nötig?",
+          "modelAnswer": "Brückenbauteile dehnen sich bei Wärme aus und ziehen sich bei Kälte zusammen. Fugen ermöglichen die Längenänderung und vermeiden Schäden.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeausdehnung",
+          "type": "open",
+          "q": "Warum eignen sich Stahl und Beton gut als Verbundwerkstoff hinsichtlich Wärmeausdehnung?",
+          "modelAnswer": "Ihre Wärmeausdehnung ist ähnlich. Dadurch entstehen bei Temperaturänderungen geringere Spannungen zwischen den Materialien.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Unterscheide Wärme und Temperatur.",
+          "modelAnswer": "Temperatur beschreibt den thermischen Zustand eines Körpers. Wärme ist Energie, die aufgrund eines Temperaturunterschieds übertragen wird.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Was bedeutet die spezifische Wärmekapazität von Wasser 4,2 kJ/(kg·K)?",
+          "modelAnswer": "Für die Erwärmung von 1 kg Wasser um 1 K sind ungefähr 4,2 kJ Energie erforderlich.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Warum benötigt ein voller Topf mehr Energie als ein halb voller, wenn beide gleich stark erwärmt werden?",
+          "modelAnswer": "Bei gleicher spezifischer Wärmekapazität und Temperaturänderung ist Q proportional zur Masse.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmetransport",
+          "type": "open",
+          "q": "Warum wird ein Metalllöffel in heißem Tee auch am Griff warm?",
+          "modelAnswer": "Wärmeleitung: Energie wird im Metall von wärmeren zu kälteren Bereichen übertragen.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmetransport",
+          "type": "open",
+          "q": "Erkläre die Konvektion beim Erwärmen von Wasser im Topf.",
+          "modelAnswer": "Erwärmtes Wasser dehnt sich gewöhnlich aus, seine Dichte sinkt und es steigt auf. Kühleres Wasser sinkt nach unten; eine Strömung entsteht.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmetransport",
+          "type": "open",
+          "q": "Wie gelangt Energie von der Sonne zur Erde? Warum nicht durch Konvektion?",
+          "modelAnswer": "Durch Wärmestrahlung, die sich auch im Vakuum ausbreitet. Konvektion benötigt strömende Materie.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmetransport",
+          "type": "open",
+          "q": "Nenne bei einem Heizkörper je ein Beispiel für Wärmeleitung, Konvektion und Wärmestrahlung.",
+          "modelAnswer": "Leitung im Metall; aufsteigende erwärmte Raumluft durch Konvektion; Wärmestrahlung vom Heizkörper zu anderen Oberflächen.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Prüfungstraining",
+          "type": "open",
+          "q": "Ein Schüler behauptet: Beim Erwärmen werden die Teilchen größer und die Dichte steigt. Korrigiere für einen Metallkörper.",
+          "modelAnswer": "Teilchen schwingen stärker und ihre mittleren Abstände wachsen. Das Volumen steigt bei gleicher Masse, daher sinkt die Dichte.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Prüfungstraining",
+          "type": "open",
+          "q": "Erkläre in einem kurzen Vortrag, wie du die Dichte eines unregelmäßigen Körpers bestimmst. Nutze 54 g, 80 ml und 100 ml.",
+          "modelAnswer": "Masse mit Waage: 54 g. Wasserstand vorher 80 ml, nach vollständigem Eintauchen 100 ml. V = 20 ml = 20 cm³. ρ = 54/20 = 2,7 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Prüfungstraining",
+          "type": "open",
+          "q": "Ein Körper mit 0,8 g/cm³ und ein Körper mit 1,2 g/cm³ werden in Wasser gelegt. Was erwartest du?",
+          "modelAnswer": "Bei Wasser mit ungefähr 1 g/cm³ schwimmt der erste Körper, der zweite sinkt, sofern keine zusätzlichen Auftriebseffekte durch eingeschlossene Luft vorliegen.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Prüfungstraining",
+          "type": "open",
+          "q": "Warum ist die Aussage 'Wasser wird beim Abkühlen immer dichter' falsch?",
+          "modelAnswer": "Unterhalb von 4 °C nimmt die Dichte beim weiteren Abkühlen wieder ab. Bei 4 °C ist sie maximal.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Prüfungstraining",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt zuerst 70 ml, danach 95 ml. Die Masse des Körpers ist 67,5 g. Bestimme seine Dichte und erkläre, warum 95 ml nicht das Körpervolumen ist.",
+          "modelAnswer": "V = 95 − 70 = 25 cm³. ρ = 67,5/25 = 2,7 g/cm³. 95 ml ist der gesamte abgelesene Wasserstand nach Eintauchen.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Prüfungstraining",
+          "type": "open",
+          "q": "Ein See ist oben 1 °C und unten 4 °C warm. Ein Mitschüler meint, das kälteste Wasser müsse immer unten sein. Widerlege.",
+          "modelAnswer": "Bei Wasser ist die Dichte bei 4 °C maximal. Wasser bei 1 °C hat eine geringere Dichte und bleibt deshalb oberhalb des dichteren Wassers.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne -20 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = -20 · 1,8 + 32 = -4 °F. K = -20 + 273,15 = 253,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne -10 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = -10 · 1,8 + 32 = 14 °F. K = -10 + 273,15 = 263,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 5 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = 5 · 1,8 + 32 = 41 °F. K = 5 + 273,15 = 278,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 12 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = 12 · 1,8 + 32 = 53,6 °F. K = 12 + 273,15 = 285,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 25 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = 25 · 1,8 + 32 = 77 °F. K = 25 + 273,15 = 298,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 37 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = 37 · 1,8 + 32 = 98,6 °F. K = 37 + 273,15 = 310,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 80 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = 80 · 1,8 + 32 = 176 °F. K = 80 + 273,15 = 353,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 100 °C in Fahrenheit und Kelvin um. Gib den Rechenweg an.",
+          "modelAnswer": "°F = 100 · 1,8 + 32 = 212 °F. K = 100 + 273,15 = 373,15 K.",
+          "why": "Kelvin ohne Gradzeichen; Fahrenheit-Offset erst nach der Multiplikation addieren."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 14 °F in Celsius um.",
+          "modelAnswer": "(14 − 32)/1,8 = -10 °C.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 50 °F in Celsius um.",
+          "modelAnswer": "(50 − 32)/1,8 = 10 °C.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 68 °F in Celsius um.",
+          "modelAnswer": "(68 − 32)/1,8 = 20 °C.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 95 °F in Celsius um.",
+          "modelAnswer": "(95 − 32)/1,8 = 35 °C.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 104 °F in Celsius um.",
+          "modelAnswer": "(104 − 32)/1,8 = 40 °C.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Temperaturskalen",
+          "type": "open",
+          "q": "Rechne 212 °F in Celsius um.",
+          "modelAnswer": "(212 − 32)/1,8 = 100 °C.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 40 ml, danach 65 ml. Die Masse beträgt 67,5 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 65 − 40 = 25 ml = 25 cm³. ρ = 67,5 g / 25 cm³ = 2,7 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 80 ml, danach 110 ml. Die Masse beträgt 234 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 110 − 80 = 30 ml = 30 cm³. ρ = 234 g / 30 cm³ = 7,8 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 55 ml, danach 75 ml. Die Masse beträgt 54 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 75 − 55 = 20 ml = 20 cm³. ρ = 54 g / 20 cm³ = 2,7 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 100 ml, danach 140 ml. Die Masse beträgt 108 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 140 − 100 = 40 ml = 40 cm³. ρ = 108 g / 40 cm³ = 2,7 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 20 ml, danach 35 ml. Die Masse beträgt 117 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 35 − 20 = 15 ml = 15 cm³. ρ = 117 g / 15 cm³ = 7,8 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 60 ml, danach 85 ml. Die Masse beträgt 22,5 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 85 − 60 = 25 ml = 25 cm³. ρ = 22,5 g / 25 cm³ = 0,9 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 120 ml, danach 170 ml. Die Masse beträgt 135 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 170 − 120 = 50 ml = 50 cm³. ρ = 135 g / 50 cm³ = 2,7 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 30 ml, danach 42 ml. Die Masse beträgt 93,6 g. Berechne Volumen und Dichte.",
+          "modelAnswer": "V = 42 − 30 = 12 ml = 12 cm³. ρ = 93,6 g / 12 cm³ = 7,8 g/cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat ein Volumen von 15 cm³ und eine Dichte von 2,7 g/cm³. Berechne seine Masse.",
+          "modelAnswer": "m = ρ · V = 2,7 · 15 = 40,5 g.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat ein Volumen von 30 cm³ und eine Dichte von 7,8 g/cm³. Berechne seine Masse.",
+          "modelAnswer": "m = ρ · V = 7,8 · 30 = 234 g.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat ein Volumen von 45 cm³ und eine Dichte von 0,8 g/cm³. Berechne seine Masse.",
+          "modelAnswer": "m = ρ · V = 0,8 · 45 = 36 g.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat ein Volumen von 120 cm³ und eine Dichte von 1,2 g/cm³. Berechne seine Masse.",
+          "modelAnswer": "m = ρ · V = 1,2 · 120 = 144 g.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat ein Volumen von 25 cm³ und eine Dichte von 8,9 g/cm³. Berechne seine Masse.",
+          "modelAnswer": "m = ρ · V = 8,9 · 25 = 222,5 g.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat die Masse 81 g und die Dichte 2,7 g/cm³. Berechne sein Volumen.",
+          "modelAnswer": "V = m/ρ = 81/2,7 = 30 cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat die Masse 156 g und die Dichte 7,8 g/cm³. Berechne sein Volumen.",
+          "modelAnswer": "V = m/ρ = 156/7,8 = 20 cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat die Masse 36 g und die Dichte 0,8 g/cm³. Berechne sein Volumen.",
+          "modelAnswer": "V = m/ρ = 36/0,8 = 45 cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Masse, Volumen und Dichte",
+          "type": "open",
+          "q": "Ein Körper hat die Masse 89 g und die Dichte 8,9 g/cm³. Berechne sein Volumen.",
+          "modelAnswer": "V = m/ρ = 89/8,9 = 10 cm³.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 0,15 kg Wasser von 21 °C auf 36 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 15 K. Q = m · c · ΔT = 0,15 · 4,2 · 15 = 9,45 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 0,2 kg Wasser von 15 °C auf 40 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 25 K. Q = m · c · ΔT = 0,2 · 4,2 · 25 = 21 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 0,5 kg Wasser von 20 °C auf 60 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 40 K. Q = m · c · ΔT = 0,5 · 4,2 · 40 = 84 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 1 kg Wasser von 20 °C auf 100 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 80 K. Q = m · c · ΔT = 1 · 4,2 · 80 = 336 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 0,25 kg Wasser von 10 °C auf 30 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 20 K. Q = m · c · ΔT = 0,25 · 4,2 · 20 = 21 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 2 kg Wasser von 18 °C auf 38 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 20 K. Q = m · c · ΔT = 2 · 4,2 · 20 = 168 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Berechne die Wärmeenergie für 0,3 kg Wasser von 25 °C auf 55 °C. Verwende c = 4,2 kJ/(kg·K).",
+          "modelAnswer": "ΔT = 30 K. Q = m · c · ΔT = 0,3 · 4,2 · 30 = 37,8 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Ein Aluminiumtopf (0,2 kg, c = 0,9 kJ/(kg·K)) enthält 1 kg Wasser. Beide werden von 20 auf 100 °C erwärmt. Berechne die gesamte Energie ohne Verluste.",
+          "modelAnswer": "ΔT = 80 K. Q Wasser = 336 kJ. Q Topf = 14,4 kJ. Gesamt: 350,4 kJ.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        },
+        {
+          "topic": "Wärmeenergie",
+          "type": "open",
+          "q": "Mit 84 kJ soll Wasser um 20 K erwärmt werden. Welche Masse ist möglich?",
+          "modelAnswer": "m = Q/(c·ΔT) = 84/(4,2·20) = 1 kg.",
+          "why": "Vergleiche deine Begründung und die Fachbegriffe mit der Musterlösung."
+        }
+      ]
     }
   ]
 }

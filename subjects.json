@@ -6512,7 +6512,9 @@
           "q": "Ein Körper erwärmt sich von 18 °C auf 43 °C. Gib die Temperaturänderung in Kelvin an.",
           "modelAnswer": "ΔT = 43 − 18 = 25 K. Temperaturdifferenzen haben in Kelvin und Grad Celsius denselben Zahlenwert.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": 25,
+          "unit": "K"
         },
         {
           "topic": "Anomalie des Wassers",
@@ -6629,14 +6631,14 @@
           "lek": true
         },
         {
-          "topic": "Experimente und Diagramme",
+          "topic": "Wärmeenergie",
           "type": "open",
           "q": "Beim Erwärmen wurden nach 0, 1, 2, 3 und 4 min die Temperaturen 21, 22, 26, 30 und 36 °C gemessen. Zeichne ein Diagramm.",
           "modelAnswer": "x-Achse: Zeit in min; y-Achse: Temperatur in °C. Gleichmäßige Skalen, Punkte (0|21), (1|22), (2|26), (3|30), (4|36) eintragen und sinnvoll verbinden.",
           "why": "Trenne Messung, Beobachtung und Erklärung; beschrifte Größen und Einheiten.",
           "scope": "extra",
           "solutionFigure": "graph",
-          "lek": true
+          "lek": false
         },
         {
           "topic": "Diffusion und Brownsche Bewegung",
@@ -6876,7 +6878,9 @@
           "q": "Rechne 14 °F in Celsius um.",
           "modelAnswer": "(14 − 32)/1,8 = -10 °C.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": -10,
+          "unit": "°C"
         },
         {
           "topic": "Temperaturskalen",
@@ -6884,7 +6888,9 @@
           "q": "Rechne 50 °F in Celsius um.",
           "modelAnswer": "(50 − 32)/1,8 = 10 °C.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": 10,
+          "unit": "°C"
         },
         {
           "topic": "Temperaturskalen",
@@ -6892,7 +6898,9 @@
           "q": "Rechne 68 °F in Celsius um.",
           "modelAnswer": "(68 − 32)/1,8 = 20 °C.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": 20,
+          "unit": "°C"
         },
         {
           "topic": "Temperaturskalen",
@@ -6900,7 +6908,9 @@
           "q": "Rechne 95 °F in Celsius um.",
           "modelAnswer": "(95 − 32)/1,8 = 35 °C.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": 35,
+          "unit": "°C"
         },
         {
           "topic": "Temperaturskalen",
@@ -6908,7 +6918,9 @@
           "q": "Rechne 104 °F in Celsius um.",
           "modelAnswer": "(104 − 32)/1,8 = 40 °C.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": 40,
+          "unit": "°C"
         },
         {
           "topic": "Temperaturskalen",
@@ -6916,7 +6928,9 @@
           "q": "Rechne 212 °F in Celsius um.",
           "modelAnswer": "(212 − 32)/1,8 = 100 °C.",
           "why": "Unterscheide Temperaturwert und Temperaturdifferenz; Kelvin ohne Gradzeichen.",
-          "lek": true
+          "lek": true,
+          "numeric": 100,
+          "unit": "°C"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -6961,7 +6975,7 @@
         {
           "topic": "Masse, Volumen und Dichte",
           "type": "open",
-          "q": "Ein Messzylinder zeigt vor dem Eintauchen 60 ml, danach 85 ml. Die Masse beträgt 22,5 g. Berechne Volumen und Dichte. Der schwimmende Körper wird mit einem dünnen Stab vollständig unter Wasser gehalten; dessen verdrängtes Volumen wird vernachlässigt. Der Körper wird mit einer dünnen Nadel vollständig unter Wasser gehalten; deren Volumen wird vernachlässigt.",
+          "q": "Ein Messzylinder zeigt vor dem Eintauchen 60 ml, danach 85 ml. Die Masse beträgt 22,5 g. Berechne Volumen und Dichte. Der schwimmende Körper wird mit einem dünnen Stab vollständig unter Wasser gehalten; dessen verdrängtes Volumen wird vernachlässigt.",
           "modelAnswer": "V = 85 − 60 = 25 ml = 25 cm³. ρ = 22,5 g / 25 cm³ = 0,9 g/cm³.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
           "lek": true
@@ -6988,7 +7002,9 @@
           "q": "Ein Körper hat ein Volumen von 15 cm³ und eine Dichte von 2,7 g/cm³. Berechne seine Masse.",
           "modelAnswer": "m = ρ · V = 2,7 · 15 = 40,5 g.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 40.5,
+          "unit": "g"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -6996,7 +7012,9 @@
           "q": "Ein Körper hat ein Volumen von 30 cm³ und eine Dichte von 7,8 g/cm³. Berechne seine Masse.",
           "modelAnswer": "m = ρ · V = 7,8 · 30 = 234 g.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 234,
+          "unit": "g"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7004,7 +7022,9 @@
           "q": "Ein Körper hat ein Volumen von 45 cm³ und eine Dichte von 0,8 g/cm³. Berechne seine Masse.",
           "modelAnswer": "m = ρ · V = 0,8 · 45 = 36 g.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 36,
+          "unit": "g"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7012,7 +7032,9 @@
           "q": "Ein Körper hat ein Volumen von 120 cm³ und eine Dichte von 1,2 g/cm³. Berechne seine Masse.",
           "modelAnswer": "m = ρ · V = 1,2 · 120 = 144 g.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 144,
+          "unit": "g"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7020,7 +7042,9 @@
           "q": "Ein Körper hat ein Volumen von 25 cm³ und eine Dichte von 8,9 g/cm³. Berechne seine Masse.",
           "modelAnswer": "m = ρ · V = 8,9 · 25 = 222,5 g.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 222.5,
+          "unit": "g"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7028,7 +7052,9 @@
           "q": "Ein Körper hat die Masse 81 g und die Dichte 2,7 g/cm³. Berechne sein Volumen.",
           "modelAnswer": "V = m/ρ = 81/2,7 = 30 cm³.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 30,
+          "unit": "cm³"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7036,7 +7062,9 @@
           "q": "Ein Körper hat die Masse 156 g und die Dichte 7,8 g/cm³. Berechne sein Volumen.",
           "modelAnswer": "V = m/ρ = 156/7,8 = 20 cm³.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 20,
+          "unit": "cm³"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7044,7 +7072,9 @@
           "q": "Ein Körper hat die Masse 36 g und die Dichte 0,8 g/cm³. Berechne sein Volumen.",
           "modelAnswer": "V = m/ρ = 36/0,8 = 45 cm³.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 45,
+          "unit": "cm³"
         },
         {
           "topic": "Masse, Volumen und Dichte",
@@ -7052,7 +7082,9 @@
           "q": "Ein Körper hat die Masse 89 g und die Dichte 8,9 g/cm³. Berechne sein Volumen.",
           "modelAnswer": "V = m/ρ = 89/8,9 = 10 cm³.",
           "why": "Gib Formel, eingesetzte Werte und passende Einheit an.",
-          "lek": true
+          "lek": true,
+          "numeric": 10,
+          "unit": "cm³"
         },
         {
           "topic": "Wärmeenergie",
@@ -7203,8 +7235,8 @@
         {
           "topic": "Experimente und Diagramme",
           "type": "open",
-          "q": "Lies beide Wasserstände ab. Berechne das Volumen des Körpers.",
-          "modelAnswer": "60 ml und 90 ml. V = 90 − 60 = 30 cm³.",
+          "q": "Lies beide Wasserstände ab und berechne das Körpervolumen in cm³.",
+          "modelAnswer": "60 ml und 90 ml. V = 30 cm³.",
           "why": "1 ml entspricht 1 cm³.",
           "figure": "cylinder",
           "numeric": 30,
@@ -7222,13 +7254,13 @@
           "lek": true
         },
         {
-          "topic": "Experimente und Diagramme",
+          "topic": "Wärmeenergie",
           "type": "open",
           "q": "Lies aus dem Diagramm die Temperatur nach 3 Minuten ab und berechne die Änderung seit Beginn.",
           "modelAnswer": "30 °C; ΔT = 30 − 21 = 9 K.",
           "why": "Temperatur und Temperaturänderung unterscheiden.",
           "figure": "graph",
-          "lek": true
+          "lek": false
         },
         {
           "topic": "Prüfungstraining",
@@ -7241,8 +7273,8 @@
         {
           "topic": "Temperatur und Teilchenmodell",
           "type": "open",
-          "q": "Nenne vier grundlegende Aussagen des Teilchenmodells.",
-          "modelAnswer": "Stoffe bestehen aus kleinsten Teilchen. Zwischen ihnen gibt es Abstände. Sie bewegen sich ständig. Zwischen ihnen wirken Kräfte.",
+          "q": "Warum ist das Teilchenmodell ein Modell und keine maßstabsgetreue Abbildung?",
+          "modelAnswer": "Es vereinfacht die Wirklichkeit, um Eigenschaften von Stoffen zu erklären. Teilchengrößen und Abstände sind in Zeichnungen nicht maßstabsgetreu.",
           "why": "Die Teilchen selbst werden beim Erwärmen nicht größer.",
           "lek": true
         },
@@ -7257,8 +7289,8 @@
         {
           "topic": "Temperaturskalen",
           "type": "open",
-          "q": "Vergleiche Celsius, Fahrenheit und Kelvin anhand von Gefrierpunkt, Siedepunkt und absolutem Nullpunkt.",
-          "modelAnswer": "Bei normalem Luftdruck: Gefrierpunkt 0 °C = 32 °F = 273,15 K; Siedepunkt 100 °C = 212 °F = 373,15 K; absoluter Nullpunkt −273,15 °C = −459,67 °F = 0 K.",
+          "q": "Warum ist eine Änderung um 10 °C gleich einer Änderung um 10 K, aber nicht um 10 °F?",
+          "modelAnswer": "Celsius und Kelvin haben gleich große Skalenschritte. 10 °C Temperaturänderung entsprechen 10 K oder 18 °F Temperaturänderung.",
           "why": "Kelvin wird ohne Gradzeichen angegeben.",
           "lek": true
         },
@@ -7268,7 +7300,9 @@
           "q": "Ein Thermometer zeigt 293,15 K. Wie viel Grad Celsius sind das?",
           "modelAnswer": "293,15 − 273,15 = 20 °C.",
           "why": "Bei Kelvin nach Celsius wird subtrahiert.",
-          "lek": true
+          "lek": true,
+          "numeric": 20,
+          "unit": "°C"
         },
         {
           "topic": "Temperaturskalen",
@@ -7282,7 +7316,7 @@
           "topic": "Anomalie des Wassers",
           "type": "open",
           "q": "Ordne Wasser bei 0, 4 und 10 °C nach seiner Dichte. Welche Aussage ist ohne weitere Messwerte sicher?",
-          "modelAnswer": "Wasser bei 4 °C ist am dichtesten. Für die Reihenfolge von 0 und 10 °C benötigt man weitere Daten.",
+          "modelAnswer": "Bei 4 °C ist die Dichte am größten. Die Reihenfolge von 0 und 10 °C lässt sich allein aus dieser Regel nicht ableiten.",
           "why": "Die Dichte steigt nicht auf beiden Seiten von 4 °C gleich stark.",
           "lek": true
         },
@@ -7297,10 +7331,12 @@
         {
           "topic": "Masse, Volumen und Dichte",
           "type": "open",
-          "q": "Ein Körper hat 0,054 kg Masse und 20 ml Volumen. Berechne die Dichte in g/cm³.",
-          "modelAnswer": "0,054 kg = 54 g; 20 ml = 20 cm³; ρ = 54/20 = 2,7 g/cm³.",
+          "q": "Ein Körper mit 0,081 kg Masse verdrängt 30 ml Wasser. Berechne die Dichte in g/cm³.",
+          "modelAnswer": "81 g / 30 cm³ = 2,7 g/cm³.",
           "why": "Einheiten vor der Rechnung umwandeln.",
-          "lek": true
+          "lek": true,
+          "numeric": 2.7,
+          "unit": "g/cm³"
         },
         {
           "topic": "Experimente und Diagramme",
@@ -7340,6 +7376,20 @@
           "Präsentation",
           "Joshua: Masse und Volumen experimentell bestimmen; Dichteformel mit Beispiel 54 g / 20 cm³ = 2,7 g/cm³."
         ]
+      ],
+      "exam": [
+        84,
+        86,
+        47,
+        89,
+        85,
+        12,
+        10,
+        18,
+        92,
+        102,
+        39,
+        43
       ]
     }
   ]
